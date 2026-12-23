@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuying Zhong</title>
+<meta name="claude:search" content="Personal website and portfolio of Yuying Zhong, a data scientist and tech lead in Chicago. One dark plum page with a drawing of customer messages grouped by topic, followed by selected work, experience, skills, education and a LinkedIn contact link. Also called a professional site, portfolio or online resume.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--up:#281a30;--ink:#fff;--soft:#d3c6da;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#49384f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:300;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:clamp(25px,3vw,32px)}
+p{margin:0;max-width:62ch;color:var(--soft)}
+a{color:inherit;text-underline-offset:5px}a:hover{color:var(--rose)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--rose);color:#1a0f1f;font-weight:600;text-decoration:none;border-radius:4px}
+.btn:hover{background:#fff;color:#1a0f1f}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px max(5vw,20px) 0}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;max-width:1240px;margin:auto}
+nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:15px}
+.hero{max-width:1240px;margin:auto;padding:clamp(28px,4vw,52px) 0 36px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center}
+h1{font-size:clamp(44px,6.4vw,84px);line-height:1}
+.hero .lead{font-size:clamp(18px,1.9vw,21px);margin:24px 0 30px;color:#fff}
+.hero figure{margin:0}#map{display:block;width:100%;height:clamp(320px,42vw,500px)}
+figcaption{font-size:14px;color:var(--soft)}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<header>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div>
+<h1>Yuying Zhong</h1>
+<p class="lead">I’m a data scientist and tech lead in Chicago. I build language systems people can use: chatbots, fine-tuned models, and tools that turn messy text into something a team can act on.</p>
+<a class="btn" href="https://www.linkedin.com/in/yuying-zhong-24828a196">Connect on LinkedIn</a>
+</div>
+<figure>
+<svg id="map" role="img" aria-label="Dots gathered in three groups labelled booking, shopping, and exchanges and returns"></svg>
+<figcaption>Customer emails, grouped by what people were asking for. An illustration of my Travelport work, not the real data.</figcaption>
+</figure>
+</div>
+</header>
+
+<style>
+#work{background:var(--up)}
+article{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px clamp(28px,6vw,88px);padding:44px 0;border-top:1px solid var(--line)}
+#work h2{margin-bottom:44px}article:last-child{padding-bottom:0}
+article h3{margin-bottom:6px}.at{font-size:15px;color:var(--rose);margin-bottom:18px}article p+p{margin-top:14px}
+.bar{margin-bottom:18px}.bar div{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.bar i{display:block;height:26px;margin-top:6px;background:var(--dusk)}.bar.on i{background:var(--rose)}
+.big{font-size:clamp(46px,6vw,72px);color:#fff}.fig+.fig{margin-top:24px}.fig p{font-size:15px}
+.flow{list-style:none;margin:0;padding:0}.flow li{padding:12px 16px;border:1px solid var(--line);margin-bottom:20px;position:relative;font-size:16px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:28px;bottom:-21px;height:20px;border-left:2px solid var(--dusk)}
+.flow li:last-child{background:var(--rose);color:#1a0f1f;border-color:var(--rose);margin:0}
+.note{font-size:14px}
+@media(max-width:640px){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+<h2>Selected work</h2>
+<article>
+<div><h3>A travel agent chatbot, from first idea to web app</h3><p class="at">Travelport</p>
+<p>I started this project from scratch and set its vision. I pulled customer emails with SQL, clustered them with embeddings and K-means, and presented the patterns to senior data and engineering leaders. That helped decide which features the chatbot should have first.</p>
+<p>I built the chatbot with Rasa and Flask as a web app colleagues could use, then explored GPT-3 and a Llama 2 model fine-tuned on travel data as a way to lower token costs. The project grew until a senior software engineering team took it forward.</p></div>
+<div><div class="bar"><div><span>Response accuracy before</span><b>40%</b></div><i style="width:40%"></i></div>
+<div class="bar on"><div><span>After fine-tuning on travel data</span><b>80%</b></div><i style="width:80%"></i></div></div>
+</article>
+<article>
+<div><h3>Verbatim, a workspace that turns meetings into documents</h3><p class="at">Community Dreams Foundation, volunteer tech lead</p>
+<p>Teams lose decisions between the meeting and the write-up. I led the idea, the feature direction and the build of Verbatim, an AI agent that drafts project documents from transcripts, looks back at past meetings, flags what is off track and suggests next steps.</p>
+<p>I directed the build in Lovable with Gemini models, and people on other cross-functional teams tested it. Drafts are checked against previously approved documents.</p></div>
+<ol class="flow"><li>Live meeting or transcript</li><li>Draft requirements, charter, roadmap or minutes</li><li>Check against approved documents</li><li>A project record the team can follow</li></ol>
+</article>
+<article>
+<div><h3>Chatbots that stay in character</h3><p class="at">CharacTour.AI</p>
+<p>I prepared movie scripts as training data and fine-tuned Llama and Qwen models with LoRA and QLoRA, so a chatbot could speak in a character’s own personality. I also built a retrieval approach with ChatGPT as an alternative.</p>
+<p>I measured results with human preference ratings, semantic similarity and an LLM as judge. The work stayed a prototype: repetition was its main weakness.</p></div>
+<div class="fig"><div class="big">On par with GPT</div><p style="margin-top:12px">in human preference ratings, at a lower cost</p></div>
+</article>
+<article>
+<div><h3>Finding suspicious activity in bank transactions</h3><p class="at">China Construction Bank</p>
+<p>I extracted and explored transaction data with SQL and Python, then built fraud models using logistic regression, random forests and neural networks. I also designed a customer ranking framework and reported recommendations to risk management teams.</p></div>
+<div><div class="fig"><div class="big">300K+</div><p>transaction records analyzed</p></div><div class="fig"><div class="big">20%</div><p>better accuracy in identifying suspicious activity, with data preparation time cut by 40%</p></div></div>
+</article>
+</div></section>
+
+<style>
+.rows{margin-top:36px}.rows>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:6px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.rows b{font-weight:500}.rows span{color:var(--soft)}
+@media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="rows">
+<div><span>Aug 2026 to now</span><b>GOFO Express<br><span>Station pick-up operations</span></b><span>Plan driver pickup routes from daily station volume, and analyze order and package data.</span></div>
+<div><span>Apr to Aug 2026</span><b>Community Dreams Foundation<br><span>Data scientist and tech lead, volunteer</span></b><span>Led Verbatim from concept to a tested product.</span></div>
+<div><span>Jan to Dec 2025</span><b>CharacTour.AI<br><span>Data scientist co-op</span></b><span>Fine-tuned and evaluated character chatbots.</span></div>
+<div><span>Earlier</span><b>Travelport<br><span>NLP and chatbot systems</span></b><span>Built a travel agent chatbot and the customer analysis behind it.</span></div>
+<div><span>2020 to 2021</span><b>China Construction Bank<br><span>Fraud and customer analytics</span></b><span>Modeled fraud and ranked customers for risk teams.</span></div>
+</div></div></section>
+
+<style>
+#skills{background:var(--dusk);color:#1a0f1f}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,6vw,88px);margin-top:36px}
+.sk p{color:#1a0f1f;margin-top:8px}
+@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="in">
+<h2>Skills</h2>
+<div class="sk">
+<div><h3>Language models</h3><p>Fine-tuning with LoRA and QLoRA, retrieval-augmented generation, LangChain, LangGraph, Hugging Face, Rasa, model evaluation</p></div>
+<div><h3>Machine learning</h3><p>Python, PyTorch, TensorFlow, clustering, classification, embeddings, hypothesis testing</p></div>
+<div><h3>Data and delivery</h3><p>SQL, Tableau, Power BI, Excel, Flask, REST APIs, Docker, Git</p></div>
+<div><h3>Working with people</h3><p>Setting product direction, leading Agile teams, gathering requirements, presenting to technical and non-technical audiences</p></div>
+</div></div></section>
+
+<section class="band" id="education"><div class="in">
+<h2>Education</h2>
+<div class="rows">
+<div><span>2025</span><b>University of Chicago</b><span>Master’s in Applied Data Science</span></div>
+<div><span>GPA 4.0</span><b>Georgia Institute of Technology</b><span>Computer Science, with concentrations in AI and in Modeling &amp; Simulation</span></div>
+<div><span>2020, GPA 3.85</span><b>Emory University</b><span>B.S. in Applied Mathematics and Economics</span></div>
+</div></div></section>
+
+<style>
+#contact{background:var(--rose);color:#1a0f1f}#contact p{color:#1a0f1f;margin:16px 0 28px}
+#contact .btn{background:#1a0f1f;color:#fff}#contact :focus-visible{outline-color:#1a0f1f}
+</style>
+<footer class="band" id="contact"><div class="in">
+<h2>Let’s talk</h2>
+<p>If you’re working on language models, chatbots or a hard data question, I’d like to hear about it. LinkedIn is the best way to reach me.</p>
+<a class="btn" href="https://www.linkedin.com/in/yuying-zhong-24828a196">Message me on LinkedIn</a>
+<p style="margin:44px 0 0;font-size:15px">Yuying Zhong, Chicago, IL</p>
+</div></footer>
+
+<script>
+{
+const svg=document.getElementById('map');
+const groups=[{n:'Booking',x:.33,y:.3,c:'#ff8fa3',k:95,s:.17},{n:'Shopping',x:.73,y:.4,c:'#fff',k:65,s:.13},{n:'Exchanges and returns',x:.44,y:.76,c:'#a994c2',k:70,s:.13}];
+const draw=()=>{
+  const w=svg.clientWidth,h=svg.clientHeight,m=Math.min(w,h);if(!w)return;
+  let seed=11,out='';const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  for(let i=0;i<60;i++)out+=`<circle cx="${r()*w}" cy="${r()*h}" r="1.8" fill="#6b5876"/>`;
+  for(const g of groups){const cx=g.x*w,cy=g.y*h;
+    for(let i=0;i<g.k;i++){const a=r()*6.283,d=Math.sqrt(r())*g.s*m*1.15,x=cx+Math.cos(a)*d*1.25,y=cy+Math.sin(a)*d;
+      out+=`<path d="M${cx} ${cy}L${x} ${y}" stroke="${g.c}" stroke-opacity=".13"/><circle cx="${x}" cy="${y}" r="${2.5+r()*4}" fill="${g.c}" fill-opacity="${.55+r()*.45}"/>`}
+    out+=`<text x="${cx}" y="${cy+g.s*m*1.15+26}" text-anchor="middle" fill="#fff" font-size="16" font-weight="500" stroke="#1a0f1f" stroke-width="5" paint-order="stroke">${g.n}</text>`}
+  svg.innerHTML=out};
+const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+</script>
+</body>
+</html>
